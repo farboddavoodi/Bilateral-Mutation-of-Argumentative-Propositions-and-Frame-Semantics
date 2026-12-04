@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this dataset version and the associated paper when using the reconstruction."
+title: "PerSRL: PASDAN status-30 reconstruction"
+type: dataset
+version: "1.0"
+date-released: 2026-12-04
+authors:
+  - name: "IUST Data Mining Laboratory"
+    affiliation: "Iran University of Science and Technology"
+license: CC-BY-4.0
+repository-code: "https://github.com/farboddavoodi/Bilateral-Mutation-of-Argumentative-Propositions-and-Frame-Semantics"
+url: "https://github.com/farboddavoodi/Bilateral-Mutation-of-Argumentative-Propositions-and-Frame-Semantics/tree/main/datasets/PerSRL"
