@@ -25,3 +25,7 @@ The depositor confirms authorization from the IUST Data Mining Laboratory for pu
 
 SHA-256 (ZIP): `f0c31d61c6d9e19fbca857a610cd6a93f5c1b3c34ea6aa29cb3376edc8323479`  
 SHA-256 (JSONL): `12bb7947dc4bb69fdc6ee2be13133b5156aacab1a40bfbda39ec177dabbe7caf`
+
+## Running notebooks
+
+See [REPRODUCIBILITY.md](../../REPRODUCIBILITY.md) and [PerSRL_data_check.ipynb](../../PerSRL_data_check.ipynb) for a CPU-only check and repository-local dataset loading instructions.
