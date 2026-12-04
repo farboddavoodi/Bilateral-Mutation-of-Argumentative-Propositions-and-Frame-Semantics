@@ -1,4 +1,4 @@
-# PerSRL — PASDAN reconstruction (v1.0)
+# PerSRL — reconstruction (v1.0)
 
 This Persian semantic role labeling dataset supports the paper *Bilateral Mutation of Argumentative Propositions and Frame Semantics: A Language-Aware SRL Downstream Task*. It is a reconstruction of the Persian experimental corpus, not a byte-for-byte authenticated copy of the deleted historical `davodi.json`.
 
